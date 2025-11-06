@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".ui.User.Fragmenttree">
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <de.hdodenhof.circleimageview.CircleImageView
+            android:id="@+id/image1"
+            android:layout_width="88dp"
+            android:layout_height="88dp"
+            android:scaleType="centerCrop"
+            android:layout_marginTop="80dp"
+            android:layout_gravity="center"
+            android:layout_alignParentTop="true"
+            android:layout_centerInParent="true"
+            android:src="@drawable/userbg" />
+        <ImageButton
+            android:id="@+id/setting"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:layout_alignParentRight="true"
+            android:layout_marginTop="48dp"
+            android:layout_marginRight="32dp"
+            android:elevation="8dp"
+            android:background="@drawable/fixty"
+            android:src="@drawable/fix" />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/text1"
+            android:text="小拜拜"
+            android:textStyle="bold"
+            android:textSize="20sp"
+            android:layout_marginTop="180dp"
+            android:layout_gravity="center"
+            android:layout_alignParentTop="true"
+            android:layout_centerInParent="true"
+            android:textAlignment="center"/>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/text2"
+            android:text="事常与人违，事总在人为"
+            android:textSize="16sp"
+            android:textColor="#878383"
+            android:layout_marginTop="208dp"
+            android:layout_gravity="center"
+            android:layout_alignParentTop="true"
+            android:layout_centerInParent="true"
+            android:textAlignment="center"/>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/collect"
+            android:text="我的收藏"
+            android:textSize="18sp"
+            android:layout_marginTop="288dp"
+            android:layout_gravity="center"
+            android:layout_alignParentTop="true"
+            android:layout_centerInParent="true"
+            android:textAlignment="center"/>
+        <LinearLayout
+            android:layout_marginTop="360dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/collectmusic"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_alignParentTop="true"
+                android:layout_centerInParent="true"
+                android:layout_gravity="center"
+                android:layout_weight="1"
+                android:text="音乐  8 条"
+                android:textAlignment="center"
+                android:textColor="#878383"
+                android:textSize="16sp" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="wrap_content"
+                android:id="@+id/collectvideo"
+                android:text="视频  12 条"
+                android:textColor="#878383"
+                android:textSize="16sp"
+                android:layout_gravity="center"
+                android:layout_alignParentTop="true"
+                android:layout_centerInParent="true"
+                android:textAlignment="center"/>
+        </LinearLayout>
+
+
+
+    </RelativeLayout>
+</FrameLayout>
